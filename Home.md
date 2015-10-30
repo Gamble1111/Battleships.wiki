@@ -28,7 +28,7 @@ Deployment Screen: On this screen the player can chose the ships on the left sid
 Game Screen: On the left side of the screen the user can see the shots he has taken, hits and misses, it also contains a small grid with the layout of your deployed ships and where the enemy has fired on. On the right side of the screen is the hotting grid where you can target the enemy ships when you are attacking.
 
 High Score screen: This screen has a list of people with their scores displayed on the right side of the screen. You can enter your name underneath this list and press the enter button to save your score. 
-
+![](http://i.imgur.com/geZ8pUJ.png)
 5. Gameplay 
 Each player can only shoot one at a time
 If you miss it is the other players turn
