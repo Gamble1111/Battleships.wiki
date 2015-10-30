@@ -1,5 +1,5 @@
 Welcome to the Battleships wiki!
-
+![](http://i.imgur.com/9F1Uo5m.png)
 3.1: Wikis and Design Documents!
 
 1. Team and Title Details
