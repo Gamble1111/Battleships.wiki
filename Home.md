@@ -1,6 +1,6 @@
 Welcome to the Battleships wiki!
 
-3.1: Wikis and Design Documents
+3.1: Wikis and Design Documents!
 
 1. Team and Title Details
 Title of game: Battleships
