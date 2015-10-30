@@ -4,7 +4,7 @@ Welcome to the Battleships wiki!
 
 1. Team and Title Details
 Title of game: Battleships
-Members: Robert Brainman, James Queripel, Phạm Hoàng Lâm
+Members: Robert Brainman, James Queripel, Hoang Lam Pham
 
 2. Overview of the gameplay. 
 This game is a 2 player game played on 4 grid maps with each player getting 2 grids. The grids are square and each individual grid has a corresponding letter and number. Players arrange their ships on the grid in any layout the chose, this is called the deployment phase. The next phase is the battle phase, the attacking player picks a grid to shoot at, and the other player checks his grid to see if it has hit one of his ships. If it is a hit the attacking player gets another go. If it is a miss the players change roles.  The target platform is for kids to young adults. The visual style is a modern military war simulator. 
