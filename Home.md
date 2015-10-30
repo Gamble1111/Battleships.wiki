@@ -15,9 +15,9 @@ This game is a 2 player game played on 4 grid maps with each player getting 2 gr
 Main Menu      High Score, main menu                              
 
  
-4. User Interface
+4. User Interface Animation: an animation will play of though stages of the game with music playing in the background.
 ![](http://i.imgur.com/XpwZxrJ.png)
-Animation: an animation will play of though stages of the game with music playing in the background.
+
 
 Main menu: The background has superimposed images of a battleship with a dynamic ranges of blue to convey the message of an open sea. The title and the logo are in the centre of the screen with the. There is a row of buttons at the bottom left of the screen where the user can navigate to other pages.
 
